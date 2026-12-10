@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Zerogot – Kurangi, Pilah, Manfaatkan, Bersama AI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Zerogot: booth pemilah sampah berbasis AI dan IoT yang mengalirkan sampah organik bersih ke maggot BSF. Proposal AI4SDGs Lab 2026, Kelompok 2.">
+<meta name="theme-color" content="#0a1b3d">
+<meta property="og:title" content="Zerogot – Kurangi, Pilah, Manfaatkan, Bersama AI">
+<meta property="og:description" content="Booth pemilah sampah berbasis AI dan IoT untuk kampus. Simulasi, dasbor prediksi, dan kalkulator maggot.">
+<meta property="og:image" content="assets/logo.png">
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="gB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7cc8ff"/><stop offset="1" stop-color="#1d6fd1"/></linearGradient>
+<linearGradient id="gG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8bf5ad"/><stop offset="1" stop-color="#12a050"/></linearGradient>
+<linearGradient id="gS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dfe5ec"/><stop offset="1" stop-color="#7b8794"/></linearGradient>
+<linearGradient id="gP" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffa6b8"/><stop offset="1" stop-color="#e0405f"/></linearGradient>
+<linearGradient id="gO" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0bd"/><stop offset="1" stop-color="#e0a93a"/></linearGradient>
+<linearGradient id="gD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27508a"/><stop offset="1" stop-color="#0f2342"/></linearGradient>
+<symbol id="s-booth" viewBox="0 0 200 160"><ellipse cx="100" cy="150" rx="82" ry="8" fill="#0006"/><rect x="30" y="40" width="140" height="104" rx="10" fill="url(#gD)"/><polygon points="14,44 186,26 186,52 14,56" fill="url(#gG)"/><rect x="62" y="62" width="76" height="30" rx="15" fill="#06151f"/><circle cx="100" cy="77" r="11" fill="url(#gB)"/><circle cx="96" cy="73" r="3.5" fill="#fff"/><circle cx="46" cy="76" r="8" fill="#f2d58a"/><rect x="38" y="102" width="36" height="40" rx="5" fill="url(#gB)"/><rect x="82" y="102" width="36" height="40" rx="5" fill="url(#gG)"/><rect x="126" y="102" width="36" height="40" rx="5" fill="url(#gS)"/><rect x="36" y="96" width="40" height="8" rx="3" fill="#fff" opacity=".9"/><rect x="80" y="96" width="40" height="8" rx="3" fill="#fff" opacity=".9"/><rect x="124" y="96" width="40" height="8" rx="3" fill="#fff" opacity=".9"/></symbol>
+<symbol id="s-bins" viewBox="0 0 200 160"><ellipse cx="100" cy="148" rx="84" ry="8" fill="#0006"/><rect x="14" y="52" width="52" height="92" rx="8" fill="url(#gB)"/><rect x="74" y="52" width="52" height="92" rx="8" fill="url(#gG)"/><rect x="134" y="52" width="52" height="92" rx="8" fill="url(#gS)"/><rect x="10" y="42" width="60" height="14" rx="5" fill="#fff" opacity=".9"/><rect x="70" y="42" width="60" height="14" rx="5" fill="#fff" opacity=".9"/><rect x="130" y="42" width="60" height="14" rx="5" fill="#fff" opacity=".9"/><circle cx="40" cy="26" r="8" fill="#7cc8ff"/><circle cx="100" cy="26" r="8" fill="#8bf5ad"/><circle cx="160" cy="26" r="8" fill="#dfe5ec"/></symbol>
+<symbol id="s-eye" viewBox="0 0 200 160"><ellipse cx="100" cy="150" rx="70" ry="7" fill="#0006"/><rect x="34" y="20" width="132" height="114" rx="22" fill="url(#gD)" stroke="#4aa3ff" stroke-width="3"/><circle cx="100" cy="77" r="40" fill="url(#gB)"/><circle cx="100" cy="77" r="24" fill="#06151f"/><circle cx="90" cy="67" r="7" fill="#fff"/><path d="M44 40v-8h8M156 40v-8h-8M44 116v8h8M156 116v8h-8" stroke="#f2d58a" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="48" y="50" width="104" height="3" rx="2" fill="#3ddc84"><animate attributeName="y" values="46;104;46" dur="3s" repeatCount="indefinite"/></rect><g fill="#3ddc84"><circle cx="176" cy="30" r="6"/><circle cx="190" cy="56" r="5"/></g><path d="M166 34l20 18" stroke="#3ddc84" stroke-width="2"/></symbol>
+<symbol id="s-chart" viewBox="0 0 200 160"><ellipse cx="100" cy="150" rx="76" ry="7" fill="#0006"/><rect x="22" y="16" width="156" height="124" rx="16" fill="url(#gD)"/><rect x="42" y="92" width="20" height="36" rx="4" fill="url(#gG)"/><rect x="70" y="74" width="20" height="54" rx="4" fill="url(#gB)"/><rect x="98" y="56" width="20" height="72" rx="4" fill="url(#gO)"/><rect x="126" y="38" width="20" height="90" rx="4" fill="url(#gP)"/><path d="M38 86L80 64 108 46 148 28" stroke="#fff" stroke-width="3" fill="none" stroke-dasharray="6 5"/><path d="M34 50H166" stroke="#ff7b93" stroke-width="2" stroke-dasharray="4 4"/><circle cx="150" cy="28" r="6" fill="#fff"/></symbol>
+<symbol id="s-maggot" viewBox="0 0 200 160"><ellipse cx="100" cy="146" rx="84" ry="8" fill="#0006"/><path d="M96 70C96 38 120 14 164 14 164 52 140 76 96 70z" fill="url(#gG)"/><path d="M100 68C120 50 140 36 158 20" stroke="#0e7a3c" stroke-width="3" fill="none"/><g fill="url(#gO)" stroke="#e0a93a" stroke-width="3"><circle cx="34" cy="116" r="17"/><circle cx="64" cy="118" r="21"/><circle cx="96" cy="118" r="23"/><circle cx="128" cy="116" r="22"/><circle cx="158" cy="108" r="19"/></g><circle cx="164" cy="103" r="4.5" fill="#1b2a1b"/><path d="M168 92q6-14 20-12" stroke="#e0a93a" stroke-width="3" fill="none"/></symbol>
+<symbol id="s-access" viewBox="0 0 200 160"><ellipse cx="100" cy="150" rx="82" ry="7" fill="#0006"/><rect x="18" y="18" width="76" height="110" rx="14" fill="url(#gD)" stroke="#f2d58a" stroke-width="2"/><g fill="url(#gO)"><circle cx="46" cy="48" r="8"/><circle cx="68" cy="48" r="8"/><circle cx="46" cy="76" r="8"/><circle cx="68" cy="100" r="8"/><circle cx="46" cy="100" r="8"/></g><circle cx="140" cy="106" r="32" fill="none" stroke="url(#gB)" stroke-width="10"/><circle cx="140" cy="106" r="6" fill="#fff"/><path d="M140 106l22-22M140 106l-22-22M140 106v32" stroke="#7cc8ff" stroke-width="3"/><path d="M118 30q14 12 0 26M134 22q26 20 0 42" stroke="#ff7b93" stroke-width="5" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="s-team" viewBox="0 0 200 160"><ellipse cx="100" cy="150" rx="84" ry="7" fill="#0006"/><path d="M10 140q0-40 34-40t34 40z" fill="url(#gB)"/><path d="M122 140q0-40 34-40t34 40z" fill="url(#gP)"/><path d="M52 140q0-48 48-48t48 48z" fill="url(#gG)"/><circle cx="44" cy="76" r="17" fill="url(#gO)"/><circle cx="156" cy="76" r="17" fill="url(#gO)"/><circle cx="100" cy="62" r="22" fill="url(#gO)"/></symbol>
+<symbol id="s-tap" viewBox="0 0 200 160"><ellipse cx="100" cy="150" rx="70" ry="7" fill="#0006"/><rect x="40" y="86" width="120" height="44" rx="12" fill="url(#gP)"/><circle cx="100" cy="86" r="16" fill="none" stroke="#f2d58a" stroke-width="3"><animate attributeName="r" values="10;40" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="1.6s" repeatCount="indefinite"/></circle><path d="M92 30v66l18-14 12 28 12-5-12-27 22-2z" fill="#fff" stroke="#0a1b3d" stroke-width="4" stroke-linejoin="round"/></symbol>
+<symbol id="i-bottle" viewBox="0 0 60 60"><rect x="21" y="3" width="18" height="8" rx="2" fill="#cfe8ff"/><path d="M22 11h16l4 10v32a4 4 0 0 1-4 4H22a4 4 0 0 1-4-4V21z" fill="url(#gB)"/><rect x="19" y="28" width="22" height="14" fill="#fff" opacity=".85"/></symbol>
+<symbol id="i-can" viewBox="0 0 60 60"><rect x="15" y="8" width="30" height="46" rx="6" fill="url(#gS)"/><ellipse cx="30" cy="9" rx="14" ry="4" fill="#e6edf5"/><rect x="15" y="24" width="30" height="14" fill="#ff7b93"/></symbol>
+<symbol id="i-food" viewBox="0 0 60 60"><ellipse cx="30" cy="42" rx="27" ry="12" fill="#f4f7fb"/><path d="M11 40q19-28 38 0z" fill="#fff3c9"/><circle cx="41" cy="30" r="7" fill="#e8863a"/><circle cx="23" cy="28" r="5" fill="#3ddc84"/></symbol>
+<symbol id="i-peel" viewBox="0 0 60 60"><path d="M9 46q4-32 36-36l6 6q-28 2-28 30z" fill="url(#gO)"/><path d="M45 10l7 6" stroke="#7a5a22" stroke-width="4"/></symbol>
+<symbol id="i-tissue" viewBox="0 0 60 60"><polygon points="8,36 14,14 26,22 36,8 50,24 52,44 34,54 14,50" fill="#fff"/><path d="M20 30l8 6 8-8" stroke="#b9c8dc" fill="none" stroke-width="2"/></symbol>
+<symbol id="i-wrap" viewBox="0 0 60 60"><path d="M5 18l8 4 6-8 8 6 8-8 6 10 10 2-4 14 4 12-14 2-8 6-8-6-12 2 2-12-4-10z" fill="url(#gP)"/><path d="M16 30h28M16 38h20" stroke="#fff" stroke-width="3" opacity=".85"/></symbol>
+<symbol id="s-map" viewBox="0 0 200 160"><ellipse cx="100" cy="150" rx="76" ry="7" fill="#0006"/><rect x="20" y="14" width="160" height="124" rx="16" fill="url(#gD)"/><path d="M50 44H150V112H84L50 92Z" fill="none" stroke="#4aa3ff" stroke-width="6" stroke-linejoin="round"/><path d="M58 52H142V104H88L58 86Z" fill="none" stroke="#ff7b93" stroke-width="4" stroke-linejoin="round"/><circle cx="150" cy="44" r="9" fill="url(#gG)"/><circle cx="84" cy="112" r="9" fill="url(#gO)"/><path d="M104 22a14 14 0 0 1 14 14c0 12-14 28-14 28S90 48 90 36a14 14 0 0 1 14-14z" fill="url(#gP)"/><circle cx="104" cy="36" r="5" fill="#fff"/></symbol><symbol id="s-chat" viewBox="0 0 200 160"><ellipse cx="100" cy="150" rx="76" ry="7" fill="#0006"/><path d="M24 24h110a14 14 0 0 1 14 14v36a14 14 0 0 1-14 14H70l-24 20V88H38a14 14 0 0 1-14-14V38a14 14 0 0 1 14-14z" fill="url(#gB)"/><path d="M76 82h86a14 14 0 0 1 14 14v28a14 14 0 0 1-14 14h-8v18l-22-18H76a14 14 0 0 1-14-14V96a14 14 0 0 1 14-14z" fill="url(#gG)"/><circle cx="60" cy="56" r="6" fill="#fff"/><circle cx="82" cy="56" r="6" fill="#fff"/><circle cx="104" cy="56" r="6" fill="#fff"/></symbol><symbol id="s-mail" viewBox="0 0 200 160"><ellipse cx="100" cy="150" rx="76" ry="7" fill="#0006"/><rect x="24" y="36" width="152" height="98" rx="14" fill="url(#gD)" stroke="#f2d58a" stroke-width="3"/><path d="M30 46l70 54 70-54" stroke="#fff" stroke-width="5" fill="none" stroke-linejoin="round"/><circle cx="160" cy="36" r="16" fill="url(#gP)"/><path d="M154 36h12M160 30v12" stroke="#fff" stroke-width="3"/></symbol></defs></svg>
+<div id="fx"></div>
+
+<div id="app">
+<header>
+  <div class="tl2"><button class="tb" id="bL" onclick="toggleLay()">Menu: kiri</button><button class="tb" id="bT" onclick="tour(0)">Tutorial website</button></div>
+  <button class="brand" onclick="go('home')" aria-label="Zerogot, ke beranda"><img class="logo" src="assets/logo.png" alt=""><span>ZEROGOT</span></button>
+  <div class="tr" role="toolbar" aria-label="Alat aksesibilitas"><button class="tb" id="bV" aria-pressed="false" onclick="toggleVoice()">Suara: mati</button><button class="tb" id="bM" aria-pressed="false" onclick="mic()">Perintah suara</button><span id="fzBox" style="display:flex;gap:4px"><button class="tb" onclick="fz(1)" aria-label="Perbesar teks">A+</button><button class="tb" onclick="fz(-1)" aria-label="Perkecil teks">A-</button></span><button class="tb" id="bC" aria-pressed="false" onclick="toggleHC()">Kontras</button></div>
+</header>
+<nav id="nav" aria-label="Menu utama"></nav>
+<main>
+
+<section class="pg" id="home">
+  <span class="chip">AI4SDGs Lab 2026</span><span class="chip">SDG 12</span><span class="chip">SDG 13</span><span class="chip">SDG 8</span>
+  <h1>Kurangi, pilah, manfaatkan.<br>Bersama AI.</h1>
+  <p>Booth beratap dengan kamera AI yang hanya membuka satu tutup yang benar, lalu mengalirkan sisa makanan bersih ke maggot BSF. Geser kartu untuk menjelajah.</p>
+  <div class="cv"><div id="trk"></div></div>
+  <div class="ctl"><button class="pk" id="pv" onclick="slide(-1)">Sebelumnya</button><div class="pr" id="pr"></div><button class="pk" id="nx" onclick="slide(1)">Berikutnya</button></div>
+  <div class="tkw">
+    <div class="card stat"><b>40%</b>sampah nasional adalah sisa makanan (SIPSN 2025)</div>
+    <div class="card stat"><b>15%</b>sampah Jawa Barat yang terkelola</div>
+    <div class="card stat"><b>4 : 1</b>kg organik menjadi kg maggot (asumsi pilot)</div>
+    <div class="card stat"><b>5 titik</b>pilot di Kampus UI Depok</div>
+  </div>
+  <h2 style="margin-top:34px">Kata pengguna</h2><div class="grid" id="fbHome"></div><button class="pk o" style="margin-top:14px" onclick="go('kontak')">Beri masukan</button>
+</section>
+
+<section class="pg" id="tutorial">
+  <h2>Cara menggunakan booth Zerogot</h2>
+  <p>Enam langkah, tanpa akun dan tanpa aplikasi. Untuk panduan memakai website ini, tekan tombol di bawah.</p>
+  <button class="pk" onclick="tour(0)">Mulai tutorial website</button>
+  <div class="grid" id="tutGrid" style="margin-top:20px"></div>
+</section>
+
+<section class="pg" id="simulasi">
+  <h2>Simulasi booth</h2>
+  <p>Pilih satu sampah. AI mengenali jenisnya dan membuka satu tutup yang benar. Bungkus mi berbumbu sengaja dibuat membingungkan agar AI meminta bantuanmu.</p>
+  <div class="sim">
+    <div class="card">
+      <svg id="booth" viewBox="0 0 360 380" role="img" aria-label="Booth Zerogot dengan tiga wadah: botol dan kaleng, organik, residu">
+        <ellipse cx="180" cy="352" rx="165" ry="9" fill="#0006"/>
+        <rect x="34" y="92" width="292" height="250" rx="8" fill="url(#gD)"/>
+        <polygon points="12,62 348,36 348,94 12,94" fill="url(#gG)"/>
+        <text x="180" y="76" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="22" fill="#fff" letter-spacing="5">ZEROGOT</text>
+        <rect x="104" y="102" width="152" height="54" rx="27" fill="#06151f"/>
+        <circle id="cam" cx="180" cy="129" r="16" fill="none" stroke="#5eead4" stroke-width="4"/><circle cx="175" cy="124" r="4" fill="#fff"/>
+        <rect id="scanl" x="112" y="106" width="136" height="3" rx="2" fill="#3ddc84"/>
+        <circle cx="66" cy="126" r="16" fill="#1d3a66" stroke="#4aa3ff" stroke-width="2"/><g stroke="#4aa3ff" stroke-width="2"><path d="M58 126h16M60 120h12M60 132h12"/></g>
+        <rect x="282" y="102" width="34" height="54" rx="7" fill="#e8eef7"/><g fill="#27508a"><circle cx="292" cy="116" r="3"/><circle cx="306" cy="116" r="3"/><circle cx="292" cy="129" r="3"/><circle cx="306" cy="141" r="3"/><circle cx="292" cy="141" r="3"/></g>
+        <circle class="led" id="l0" cx="90" cy="168" r="8" style="color:#4aa3ff"/><circle class="led" id="l1" cx="180" cy="168" r="8" style="color:#3ddc84"/><circle class="led" id="l2" cx="270" cy="168" r="8" style="color:#dfe5ec"/>
+        <use id="it" href="#i-bottle" x="154" y="174" width="52" height="52"/>
+        <g id="bins"></g>
+        <line x1="12" y1="370" x2="348" y2="370" stroke="#f5c542" stroke-width="8" stroke-dasharray="14 8"/>
+      </svg>
+      <p style="font-size:.85rem;margin:0">Garis kuning di lantai adalah jalur pemandu (guiding block) menuju booth.</p>
+    </div>
+    <div>
+      <h3>Pilih sampahmu</h3>
+      <div class="items" id="items"></div>
+      <div id="status" role="status" aria-live="polite">Pilih satu sampah untuk dipindai.</div>
+      <div class="grid" style="grid-template-columns:repeat(3,1fr)">
+        <div class="card stat" style="padding:12px"><b id="sN">0</b>setoran</div>
+        <div class="card stat" style="padding:12px"><b id="sK">0</b>kg terpilah</div>
+        <div class="card stat" style="padding:12px"><b id="sC">0</b>kg CO2e*</div>
+      </div>
+      <ol class="log" id="log" reversed></ol>
+      <p style="font-size:.78rem">*Estimasi ilustrasi dari organik yang dialihkan, bukan angka resmi.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pg" id="ai">
+  <h2>Dua AI yang bekerja bersama</h2>
+  <div class="grid">
+    <div class="card"><svg class="ill" style="height:150px"><use href="#s-eye"/></svg><span class="chip">AI 1 Computer Vision</span><h3>Kamera pemilah</h3><p>Model ringan (MobileNet atau YOLO kecil) berjalan di perangkat pada Raspberry Pi, jadi cepat, hemat kuota, dan tetap jalan saat internet lemah. Gambar mentah dihapus setelah klasifikasi.</p>
+      <p><b>Terakhir dipindai:</b> <span id="aiLast">belum ada</span></p><div class="bar"><i id="aiBar" style="width:0"></i></div>
+      <p style="font-size:.86rem;margin-top:8px">Keyakinan di bawah 70% berarti AI bertanya ke pengguna. Target akurasi: minimal 80% di MVP dan 90% setelah uji lapangan.</p></div>
+    <div class="card"><svg class="ill" style="height:150px"><use href="#s-chart"/></svg><span class="chip">AI 2 Time-Series</span><h3>Prediksi tong penuh</h3><p>Riwayat setoran dan sensor ultrasonik dipakai memprediksi kapan tiap wadah penuh, termasuk lonjakan jam makan siang dan wisuda. Hasilnya menjadi rute petugas. Di awal pilot, alarm memakai ambang sensor sederhana.</p>
+      <button class="pk" onclick="go('dasbor')">Lihat di dasbor</button></div>
+  </div>
+  <div class="flow"><span>Booth: kamera dan sensor</span><em>&rsaquo;</em><span>AI 1 di perangkat</span><em>&rsaquo;</em><span>IoT</span><em>&rsaquo;</em><span>Cloud: AI 2</span><em>&rsaquo;</em><span>Bot petugas</span><em>+</em><span>Dasbor</span><em>+</em><span>Biopond maggot</span></div>
+  <div class="card"><h3>AI yang bertanggung jawab</h3><p style="margin:0">Kamera tidak merekam wajah. Data dienkripsi, akses berbasis peran, keputusan AI dicatat untuk audit, dan rancangan mengacu pada UU PDP No. 27 Tahun 2022. Booth bisa dipakai tanpa akun dan tanpa smartphone.</p></div>
+</section>
+
+<section class="pg" id="dasbor">
+  <h2>Dasbor pengelola</h2>
+  <p>Data simulasi langsung. Setoran organik di halaman simulasi menambah isi booth T1. Pilih booth untuk melihat prediksi AI 2.</p>
+  <div class="sim">
+    <div class="card"><h3>Status wadah organik</h3><div id="boothRows"></div></div>
+    <div>
+      <div class="card"><h3 id="fcT">Prakiraan</h3><svg id="fc" viewBox="0 0 300 130" style="width:100%"></svg><p id="fcP" style="font-size:.9rem;margin:0"></p></div>
+      <div class="bot" style="margin-top:14px"><b>Bot Telegram petugas</b><div id="botMsgs"><p>Menunggu alarm...</p></div></div>
+      <div class="card" style="margin-top:14px"><h3>Rute prioritas</h3><ol id="route" style="margin:0;padding-left:20px"></ol></div>
+    </div>
+  </div>
+</section>
+
+<section class="pg" id="maggot">
+  <h2>Dari sisa makanan jadi nilai</h2>
+  <svg class="ill" style="height:150px;max-width:260px"><use href="#s-maggot"/></svg>
+  <div class="flow"><span>Organik bersih</span><em>&rsaquo;</em><span>Diangkut segar</span><em>&rsaquo;</em><span>Biopond BSF (terpisah dari booth)</span><em>&rsaquo;</em><span>Pakan</span><em>+</em><span>Kasgot</span></div>
+  <div class="card">
+    <label for="kg"><b>Organik terpilah per booth per bulan: <span id="kgV">240</span> kg</b></label><input type="range" id="kg" min="60" max="400" step="10" value="240">
+    <label for="nb"><b>Jumlah booth: <span id="nbV">5</span></b></label><input type="range" id="nb" min="1" max="15" value="5">
+    <div class="grid" style="margin-top:14px">
+      <div class="card stat"><b id="oM">0</b>kg maggot segar (sekitar 25%)</div>
+      <div class="card stat"><b id="oK">0</b>kg kasgot (sekitar 30%)</div>
+      <div class="card stat"><b id="oR">0</b>pendapatan maggot dan kasgot per bulan</div>
+    </div>
+    <p style="font-size:.85rem;margin:10px 0 0">Asumsi proposal: maggot Rp5.000/kg dan kasgot Rp1.500/kg. Angka dikoreksi dengan data pilot.</p>
+  </div>
+  <div class="grid" style="margin-top:16px">
+    <div class="card"><h3>Balik modal per booth</h3><p style="margin:0">Biaya prototipe sekitar Rp6.770.000. Skenario dasar sekitar 11 bulan, konservatif sekitar 33 bulan. Dengan kontribusi mitra atau CSR Rp500.000 per bulan, skenario konservatif menjadi sekitar 10 bulan.</p></div>
+    <div class="card"><h3>Sumber pendapatan lain</h3><p style="margin:0">Plastik terpilah, kemitraan CSR dan ESG, kontrak data untuk pengelola kawasan, serta hibah inovasi.</p></div>
+  </div>
+</section>
+
+<section class="pg" id="inklusi">
+  <h2>Bisa dipakai siapa saja</h2>
+  <p>Setiap kartu bisa dibacakan. Aktifkan suara di menu atas, lalu tekan Dengarkan.</p>
+  <div class="grid" id="inkGrid"></div>
+  <div class="card" style="margin-top:16px"><h3>Rancangan fisik booth</h3><p>Jalur pemandu dan lantai datar, ruang manuver kursi roda sekitar 150 cm, lubang buang dan panel taktil pada target ketinggian sekitar 80 sampai 110 cm, kamera hanya menghadap area buang, dan lampu LED untuk malam hari. Ukuran final divalidasi bersama Rizal dan pengguna lain.</p><p style="margin:0"><b>Website ini</b> bisa dipakai dengan keyboard, punya mode kontras tinggi, ukuran teks yang diatur, dan panduan suara berbahasa Indonesia.</p></div>
+</section>
+
+<section class="pg" id="tim">
+  <h2>Tim Zerogot</h2>
+  <p>Kelompok 2, AI4SDGs Lab 2026, InfraDigital Foundation. Dirancang bersama penyandang disabilitas dengan prinsip Nothing About Us Without Us.</p>
+  <div class="grid" id="teamGrid"></div>
+  <h3 style="margin-top:28px">Peta jalan</h3>
+  <div class="tlv">
+    <div><b>Bulan 1. Riset dan desain.</b><br>Audit sampah 7 hari, dataset lokal, desain booth bersama Rizal.</div>
+    <div><b>Bulan 2 sampai 3. Prototipe MVP.</b><br>Perakitan booth, pelatihan AI 1, dasbor, bot, biopond demo.</div>
+    <div><b>Bulan 4 sampai 5. Uji lapangan.</b><br>5 booth di UI dan uji kebergunaan oleh minimal 3 penyandang disabilitas per ragam.</div>
+    <div><b>Bulan 6 sampai 8. Kemitraan.</b><br>Bank sampah, pengelola maggot, halaman poin warga.</div>
+    <div><b>Bulan 9 sampai 12. Replikasi.</b><br>Seluruh fakultas UI, lalu Jakarta dan Jawa Barat.</div>
+  </div>
+  <div class="grid">
+    <div class="card"><h3>Titik pilot Kampus UI Depok</h3><p style="margin:0">T1 St. Pondok Cina, T2 Stasiun UI, T3 Balairung, T4 FT, T5 FISIP.</p></div>
+    <div class="card"><h3>Anggaran pilot</h3><p style="margin:0">5 booth, biopond, dasbor, pelatihan model, uji aksesibilitas, sosialisasi, operasional 6 bulan, dan cadangan 10%. Total sekitar Rp53.185.000.</p></div>
+  </div>
+  <p style="font-size:.85rem;margin-top:14px">Sumber data: SIPSN KLH 2025, GoodStats, Kementerian Lingkungan Hidup, WALHI. Angka simulasi di situs ini bersifat ilustrasi.</p>
+</section>
+
+<section class="pg" id="peta">
+  <h2>Peta titik pilot di Kampus UI Depok</h2>
+  <p>Peta skematis berdasarkan rute Bikun UI, tidak berskala. Tekan titik T1 sampai T5 untuk melihat alasan pemilihannya. Posisi tepat ditentukan saat survei lokasi.</p>
+  <div class="sim"><div class="card"><svg id="map" viewBox="0 0 400 470" role="img" aria-label="Peta skematis titik penempatan Zerogot di Kampus UI Depok"></svg></div>
+  <div><div class="card" id="mapInfo"><h3>Pilih titik</h3><p style="margin:0">Tekan salah satu lingkaran hijau T1 sampai T5 pada peta.</p></div>
+  <div class="card" style="margin-top:14px"><h3>Legenda</h3><p style="margin:0">Lingkaran hijau bertanda T: titik Fase 1 (pilot MVP). Titik hijau muda: Fase 2, perluasan ke tiap fakultas. Titik gelap: halte tanpa bin. Garis biru: rute dalam Bikun. Garis merah: rute luar.</p></div>
+  <div class="card" style="margin-top:14px"><h3>Kriteria penempatan</h3><p style="margin:0">Lalu lintas mahasiswa tinggi, dekat area makan dan kantin, aksesibel untuk kursi roda dengan jalur pemandu, tersedia listrik dan sinyal serta terlindung hujan, dan dekat tempat penampungan sementara.</p></div></div></div>
+</section>
+
+<section class="pg" id="tanya">
+  <h2>Tanya Zerogot</h2>
+  <p>Bingung ini sampah apa dan masuk wadah mana? Tulis nama sampahnya, AI akan menyarankan.</p>
+  <div class="card"><div class="chat" id="chat" aria-live="polite"></div>
+  <div class="qc" id="qc"></div>
+  <div class="cf"><input id="qi" placeholder="Contoh: bungkus mi, kulit jeruk, gelas kopi" aria-label="Nama sampah" maxlength="80"><button class="pk" id="qb">Tanya</button></div>
+  <small style="color:var(--mut)">Jawaban memakai basis aturan Zerogot. Untuk AI sungguhan, hubungkan endpoint di js/config.js (lihat README).</small></div>
+</section>
+
+<section class="pg" id="kontak">
+  <h2>Kontak dan suara pengguna</h2>
+  <div class="card" style="margin-bottom:18px"><svg class="ill" style="height:110px;max-width:200px"><use href="#s-mail"/></svg><h3>Ada hal mendesak? Hubungi Tim Zerogot</h3><p>Booth rusak, tutup tidak terbuka, atau butuh bantuan aksesibilitas? Kabari kami lewat Instagram atau email.</p>
+  <a class="pk" id="ctIg" href="https://instagram.com/zerogot" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none">Instagram @zerogot</a> <a class="pk o" id="ctEm" style="display:inline-block;text-decoration:none">Email tim</a></div>
+  <div class="sim"><div><h3>Testimoni pengguna</h3><div class="grid" style="grid-template-columns:1fr" id="fbList"></div></div>
+  <div class="card fm"><h3>Tulis masukanmu</h3>
+  <label>Nama (boleh kosong)<input id="fn" maxlength="40"></label>
+  <label>Kamu sebagai<select id="fs"><option>Mahasiswa</option><option>Petugas kebersihan</option><option>Pengelola kampus</option><option>Penyandang disabilitas</option><option>Lainnya</option></select></label>
+  <div>Penilaian<div class="stb" id="stb" role="group" aria-label="Penilaian bintang"></div></div>
+  <label>Masukan<textarea id="fm" rows="4" maxlength="400"></textarea></label>
+  <button class="pk" onclick="sendFb()">Kirim masukan</button><small id="fbS" style="color:var(--mut)" role="status"></small></div></div>
+</section>
+<footer><span>Copyright &copy; 2026 Zerogot. Kelompok 2, AI4SDGs Lab 2026.</span><span><a id="ftIg" href="https://instagram.com/zerogot" target="_blank" rel="noopener" style="color:var(--gold)">Instagram @zerogot</a> &nbsp; <a href="#kontak" style="color:var(--gold)">Kontak</a></span></footer>
+</main>
+</div>
+
+<div id="intro"><button class="pk o sk" onclick="enter()">Lewati</button><div id="dep" aria-hidden="true"><span id="depT">0 m</span><b><i id="depB"></i></b></div><div class="ib" id="ib"></div><div class="dv">
+<section class="ds"><div class="w"><div class="orb"><i></i><i></i><img src="assets/logo.png" alt="Logo Zerogot"></div><p class="wl">WELCOME TO</p><h1 id="iT" aria-label="Zerogot"></h1><p class="tg">Kurangi, Pilah, Manfaatkan, Bersama AI</p><p class="kl">Kelompok 2, AI4SDGs Lab 2026</p><ul id="iTm"></ul><div class="cue">Gulir ke bawah untuk menyelam<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></div></div></section>
+<section class="ds"><div class="w"><h2 class="rv">Latar belakang</h2><p class="rv" style="margin:0 auto 10px">Di lingkungan Universitas Indonesia, sampah organik, anorganik, dan residu berpotensi dibuang dalam wadah yang sama. Sisa makanan yang tercampur plastik, tisu, dan rokok sulit diolah menjadi pakan maggot, sementara botol plastik bernilai ikut terbuang. Sisa makanan yang menumpuk di TPA juga menghasilkan gas metana, gas rumah kaca yang jauh lebih kuat daripada karbon dioksida.</p><div class="ug"><div class="card stat rv"><b>31,4 juta ton</b>timbulan sampah nasional 2025 (SIPSN)</div><div class="card stat rv"><b>40%</b>sampah nasional adalah sisa makanan</div><div class="card stat rv"><b>15%</b>sampah Jawa Barat yang baru terkelola</div><div class="card stat rv"><b>59%</b>sampah Jawa Barat berasal dari rumah tangga</div></div></div></section>
+<section class="ds"><div class="w"><h2 class="rv">Manfaat</h2><div class="ug"><div class="card rv"><svg class="ill" style="height:84px"><use href="#s-tap"/></svg><h3>Warga dan mahasiswa</h3><p>Memilah jadi mudah dan menjadi pengalaman belajar langsung tentang AI dan keberlanjutan.</p></div><div class="card rv"><svg class="ill" style="height:84px"><use href="#s-bins"/></svg><h3>Petugas kebersihan</h3><p>Pekerjaan terarah, lebih sedikit kontak dengan sampah campur, dan dapat notifikasi ke ponsel.</p></div><div class="card rv"><svg class="ill" style="height:84px"><use href="#s-chart"/></svg><h3>Pengelola kampus</h3><p>Data akurat, monitoring, dan laporan untuk perencanaan serta pelaporan keberlanjutan.</p></div><div class="card rv"><svg class="ill" style="height:84px"><use href="#s-maggot"/></svg><h3>Pengelola maggot dan peternak</h3><p>Pasokan organik bersih untuk maggot, pakan, dan pupuk kasgot.</p></div><div class="card rv"><svg class="ill" style="height:84px"><use href="#s-access"/></svg><h3>Penyandang disabilitas</h3><p>Akses setara ke layanan sampah dan peluang kerja.</p></div></div></div></section>
+<section class="ds"><div class="w"><h2 class="rv">Kegunaan</h2><div class="ug"><div class="card rv"><svg class="ill" style="height:84px"><use href="#s-eye"/></svg><h3>Pilah di sumber</h3><p>Kamera AI membuka satu tutup yang benar, dipandu lampu dan suara.</p></div><div class="card rv"><svg class="ill" style="height:84px"><use href="#s-chart"/></svg><h3>Prediksi dan rute angkut</h3><p>AI 2 memprediksi tong penuh agar sampah organik diangkut saat segar.</p></div><div class="card rv"><svg class="ill" style="height:84px"><use href="#s-maggot"/></svg><h3>Organik menjadi maggot</h3><p>Sisa makanan bersih diolah menjadi maggot dan kasgot yang bernilai ekonomi.</p></div><div class="card rv"><svg class="ill" style="height:84px"><use href="#s-booth"/></svg><h3>Laporan dampak</h3><p>Dasbor menghitung kilogram terpilah dan estimasi emisi yang dihindari.</p></div></div></div></section>
+<section class="ds"><div class="w"><h2 class="rv">Kamu sudah sampai di dasar.<br>Saatnya masuk.</h2><p class="rv" style="margin:0 auto 20px">Jelajahi simulasi booth, dasbor, peta titik pilot, dan tanya AI kami.</p><button class="pk rv" style="font-size:1.1rem;padding:18px 34px" onclick="enter()">Masuk ke website Zerogot</button></div></section>
+</div></div>
+
+<div id="blk"></div><div id="spot"></div><div id="fing"><svg viewBox="0 0 40 40"><path d="M10 3v26l7-6 5 11 5-2-5-11 9-1z" fill="#fff" stroke="#0a1b3d" stroke-width="2.4" stroke-linejoin="round"/></svg></div>
+<div id="tip" role="dialog" aria-live="polite"><small id="tC"></small><h3 id="tH"></h3><p id="tD2"></p><div class="a"><button class="pk o" id="tB" onclick="tour(tI-1)">Kembali</button><button class="pk" id="tN" onclick="tour(tI+1)">Lanjut</button></div><button class="sp" style="margin-top:10px;color:#0a1b3d;border-color:#9fb6d3" onclick="tourEnd()">Lewati tutorial</button></div>
+
+
+<noscript><p style="padding:24px">Website Zerogot membutuhkan JavaScript. Aktifkan JavaScript di browser Anda.</p></noscript>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
