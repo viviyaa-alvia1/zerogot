@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],R=document.documentElement,safe=f=>{try{return f()}catch(e){}};
 /* FOTO TIM: isi photo di js/config.js (TEAM_PHOTOS). */
-const TEAM=[{n:'Rakha Bari Zhafran',i:'Universitas Indonesia',r:'Anggota tim'},{n:'Alvia Setyani Putri',i:'Universitas Indonesia',r:'Anggota tim'},{n:'Muhammad Rizal',i:'Difabel',r:'Anggota tim'},{n:'Yuyun Yuningsih',i:'Universitas Satya Negara Indonesia',r:'Anggota tim'}];
+const TEAM=[{n:'Rakha Bari Zhafran',i:'Universitas Indonesia',r:'Anggota tim'},{n:'Alvia Setyani Putri',i:'Universitas Indonesia',r:'Anggota tim'},{n:'Muhammad Rizal',i:'Difabel',r:'Anggota tim'},{n:'Fahri Halianto',i:'Universitas Indonesia',r:'Anggota tim'}];
 const PAGES=[['home','s-booth','Beranda'],['tutorial','s-tap','Cara pakai'],['simulasi','s-bins','Simulasi booth'],['ai','s-eye','AI Zerogot'],['dasbor','s-chart','Dasbor'],['maggot','s-maggot','Maggot'],['inklusi','s-access','Inklusi'],['peta','s-map','Peta UI'],['tanya','s-chat','Tanya AI'],['tim','s-team','Tim'],['kontak','s-mail','Kontak']];
 const CATS=[{n:'Botol & kaleng',col:'#4aa3ff',say:'tutup biru'},{n:'Organik',col:'#3ddc84',say:'tutup hijau'},{n:'Residu',col:'#9ca3af',say:'tutup abu'}];
 const ITEMS=[{n:'Botol plastik',s:'i-bottle',c:0,p:96,kg:.03},{n:'Kaleng minuman',s:'i-can',c:0,p:93,kg:.02},{n:'Sisa nasi dan lauk',s:'i-food',c:1,p:95,kg:.25},{n:'Kulit pisang',s:'i-peel',c:1,p:91,kg:.1},{n:'Tisu bekas',s:'i-tissue',c:2,p:88,kg:.01},{n:'Bungkus mi berbumbu',s:'i-wrap',c:2,p:57,kg:.03,amb:1}];
