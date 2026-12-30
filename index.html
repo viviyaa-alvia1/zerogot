@@ -11,7 +11,7 @@
 <meta property="og:image" content="assets/logo.png">
 <link rel="icon" href="assets/logo.png" type="image/png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -43,8 +43,23 @@
   <div class="tl2"><button class="tb" id="bL" onclick="toggleLay()">Menu: kiri</button><button class="tb" id="bT" onclick="tour(0)">Tutorial website</button></div>
   <button class="brand" onclick="go('home')" aria-label="Zerogot, ke beranda"><img class="logo" src="assets/logo.png" alt=""><span>ZEROGOT</span></button>
   <div class="tr" role="toolbar" aria-label="Alat aksesibilitas"><button class="tb" id="bV" aria-pressed="false" onclick="toggleVoice()">Suara: mati</button><button class="tb" id="bM" aria-pressed="false" onclick="mic()">Perintah suara</button><span id="fzBox" style="display:flex;gap:4px"><button class="tb" onclick="fz(1)" aria-label="Perbesar teks">A+</button><button class="tb" onclick="fz(-1)" aria-label="Perkecil teks">A-</button></span><button class="tb" id="bC" aria-pressed="false" onclick="toggleHC()">Kontras</button></div>
+  <div class="m-right">
+    <button class="m-cur" id="mCur" type="button" onclick="toggleMob()" aria-label="Halaman aktif, buka menu">Beranda</button>
+    <button class="tb m-btn" id="bMob" type="button" aria-label="Buka menu navigasi dan alat" aria-expanded="false" aria-controls="mDrawer" onclick="toggleMob()"><span class="m-ico" aria-hidden="true"><i></i><i></i><i></i></span><span>Menu</span></button>
+  </div>
 </header>
-<nav id="nav" aria-label="Menu utama"></nav>
+<div id="mBack" onclick="toggleMob(false)" aria-hidden="true"></div>
+<div id="mDrawer">
+  <div class="md-head">
+    <b>Menu Navigasi</b>
+    <button class="tb md-x" type="button" onclick="toggleMob(false)" aria-label="Tutup menu">&#10005; Tutup</button>
+  </div>
+  <nav id="nav" aria-label="Menu utama"></nav>
+  <div id="mToolsWrap" class="md-tools">
+    <small class="md-lbl">Aksesibilitas &amp; Panduan</small>
+    <div id="mTools"></div>
+  </div>
+</div>
 <main>
 
 <section class="pg" id="home">
@@ -312,7 +327,7 @@
 
 
 <noscript><p style="padding:24px">Website Zerogot membutuhkan JavaScript. Aktifkan JavaScript di browser Anda.</p></noscript>
-<script src="js/config.js"></script>
-<script src="js/app.js"></script>
+<script src="js/config.js?v=3"></script>
+<script src="js/app.js?v=3"></script>
 </body>
 </html>

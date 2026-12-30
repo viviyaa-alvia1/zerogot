@@ -182,3 +182,47 @@ footer{margin-top:44px;padding:22px 0 8px;border-top:1px solid var(--line);displ
 .hc #koin .k-receipt{background:#000;border:2px dashed #ffe600}
 .hc #koin button:disabled{background:#000;color:#fff;border:2px dashed #fff;opacity:.65}
 @media(max-width:560px){#koin .k-dep-btns{grid-template-columns:1fr}}
+
+/* navigasi mobile modern (slide-over drawer <=900px, desktop >900px tetap utuh) */
+.m-right,#mBack,.md-head,#mToolsWrap{display:none}
+#mDrawer{display:contents}
+@media(max-width:900px){
+  #app,.top #app{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "m";align-content:start}
+  header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;z-index:45}
+  header>.tl2,header>.tr{display:none}
+  .brand{order:0;grid-column:auto;justify-self:start;font-size:1.18rem;letter-spacing:.11em;gap:8px}
+  .logo{width:34px;height:34px}
+  .m-right{display:flex;align-items:center;gap:8px;min-width:0}
+  .m-cur{border:1px solid var(--line);background:#ffffff0e;color:var(--mut);border-radius:999px;padding:5px 11px;font-size:.78rem;font-weight:600;max-width:132px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .m-btn{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:12px;background:#ffffff16;border:1px solid #ffffff38;font:700 .83rem Sora,sans-serif;color:#fff}
+  .m-ico{width:17px;height:12px;position:relative;display:inline-block;flex:none}
+  .m-ico i{position:absolute;left:0;right:0;height:2px;border-radius:2px;background:currentColor;transition:transform .25s,opacity .2s,top .25s}
+  .m-ico i:nth-child(1){top:0}.m-ico i:nth-child(2){top:5px;background:var(--gold)}.m-ico i:nth-child(3){top:10px}
+  .mopen{overflow:hidden}
+  .mopen .m-btn{background:var(--cor);color:#2a0710;border-color:var(--cor)}
+  .mopen .m-ico i:nth-child(1){top:5px;transform:rotate(45deg)}.mopen .m-ico i:nth-child(2){opacity:0}.mopen .m-ico i:nth-child(3){top:5px;transform:rotate(-45deg)}
+  #mBack{display:block;position:fixed;inset:0;z-index:55;background:#040b1db8;backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .28s ease}
+  .mopen #mBack{opacity:1;pointer-events:auto}
+  #mDrawer{display:flex;flex-direction:column;position:fixed;top:0;right:0;bottom:0;width:min(320px,86vw);z-index:60;background:linear-gradient(170deg,#0a1b3dfa,#0b3650fa 60%,#0b463efa);backdrop-filter:blur(18px);border-left:1px solid var(--line);box-shadow:-20px 0 50px #0009;padding:calc(12px + env(safe-area-inset-top,0px)) 14px calc(18px + env(safe-area-inset-bottom,0px));overflow-y:auto;overscroll-behavior:contain;transform:translateX(105%);visibility:hidden;transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s}
+  .mopen #mDrawer{transform:translateX(0);visibility:visible}
+  .md-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:4px 4px 12px;border-bottom:1px solid var(--line);margin-bottom:10px}
+  .md-head b{font:700 1rem Sora,sans-serif}
+  .md-x{padding:6px 12px;font-size:.8rem;border-radius:10px}
+  #mDrawer nav,.top #mDrawer nav{position:static;top:auto;height:auto;overflow:visible;background:none;backdrop-filter:none;border:0;padding:0;flex-direction:column;flex-wrap:nowrap;justify-content:flex-start;gap:5px}
+  #mDrawer nav button,.top #mDrawer nav button{width:100%;white-space:normal;border-radius:14px;padding:7px 10px;background:#ffffff08;font-size:.92rem}
+  #mDrawer nav button[aria-current=page]{background:var(--cor);color:#2a0710;font-weight:700}
+  #mDrawer nav .ni{width:42px;height:34px;border-radius:10px}
+  #mToolsWrap{display:block;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+  .md-lbl{display:block;font:700 .74rem Sora,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin:0 4px 8px}
+  #mTools .tl2,#mTools .tr{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-start;margin-bottom:6px}
+  #mTools #bL{display:none}
+  #mTools .tb{padding:7px 11px;font-size:.82rem;border-radius:10px}
+  .hc #mDrawer{background:#000;border-left:2px solid #fff;box-shadow:none}
+  .hc #mBack{background:#000000d9}
+  .hc .m-cur{background:#000;border-color:#fff;color:#ffe600}
+  .hc .m-btn{background:#000;border-color:#fff;color:#fff}
+  .hc .mopen .m-btn{background:#ffe600;border-color:#ffe600;color:#000}
+  .hc #mDrawer nav button{background:#000;border-color:#ffffff55}
+  .hc #mDrawer nav button[aria-current=page]{background:#ffe600;color:#000;border-color:#ffe600}
+}
+@media(max-width:375px){.m-cur{display:none}}
