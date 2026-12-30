@@ -18,3 +18,19 @@ const CONFIG = {
   /* Pengiriman masukan ke luar browser (opsional, misalnya Formspree). */
   feedbackEndpoint: ''
 };
+
+/* KONFIGURASI TARIF KOIN & PENUKARAN E-WALLET (DEMO SIMULASI) */
+const REWARD = {
+  BOTTLE_COIN: 10,        // 1 Botol Plastik PET = 10 Koin = Rp100
+  CAN_COIN: 25,           // 1 Kaleng Aluminium = 25 Koin = Rp250
+  COIN_TO_IDR: 10,        // 1 Koin = Rp10
+  MIN_REDEEM_COIN: 1000,  // Minimal tukar = 1.000 Koin / Rp10.000
+  EWALLETS: ['DANA', 'GoPay', 'OVO', 'ShopeePay'],
+  BOOTHS: [
+    'T1 St. Pondok Cina',
+    'T2 Stasiun UI',
+    'T3 Balairung',
+    'T4 FT',
+    'T5 FISIP'
+  ]
+};

@@ -129,3 +129,56 @@ footer{margin-top:44px;padding:22px 0 8px;border-top:1px solid var(--line);displ
 /* ponsel: kontrol kartu dan header lebih ringkas */
 .ctl{flex-wrap:wrap}
 @media(max-width:560px){.pr i{width:22px}.pr i.on{width:34px}.pk{padding:12px 16px}.tb{padding:5px 9px;font-size:.78rem}header{padding:8px 12px}.tl2,.tr{gap:5px}}
+
+/* halaman #koin (terisolasi, tidak mengubah style halaman lain) */
+#koin .k-banner{border-left:4px solid var(--gold);background:#f2d58a14;font-size:.92rem;color:var(--ink);margin-bottom:16px}
+#koin .k-qr{margin-bottom:16px}
+#koin .k-qr-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:14px}
+#koin .k-qr-act{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#koin .k-qr-act select{flex:1 1 220px;min-width:180px}
+#koin .k-badge-on{background:#3ddc8426;border-color:var(--grn);color:#9bf5c3;margin:0}
+#koin .k-badge-off{margin:0;color:var(--mut)}
+#koin .k-stats{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:0;margin-bottom:16px}
+#koin .k-stats .stat b{font-size:clamp(1.45rem,2.5vw,2rem)}
+#koin .k-prog-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+#koin .k-drop-card{display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+#koin .k-dep-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+#koin .k-dep{padding:12px 14px;font-size:.9rem;text-align:center}
+#koin .k-fast{grid-column:1/-1}
+#koin .k-drop-box{background:#06122e;border:1px solid var(--line);border-radius:16px;padding:12px 14px;display:grid;gap:8px}
+#koin .k-step{display:flex;align-items:center;gap:10px;font-size:.88rem;color:var(--mut);opacity:.55;transition:.2s}
+#koin .k-step span{width:24px;height:24px;border-radius:50%;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;font:700 .78rem Sora,sans-serif;flex:none}
+#koin .k-step.act{opacity:1;color:var(--ink);font-weight:700}
+#koin .k-step.act span{background:var(--blu);border-color:var(--blu);color:#041326}
+#koin .k-step.ok{opacity:1;color:var(--grn);font-weight:700}
+#koin .k-step.ok span{background:var(--grn);border-color:var(--grn);color:#04261a}
+#koin .k-reset-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding-top:12px;border-top:1px dashed var(--line)}
+#koin .k-reset-row .sp:hover{border-color:var(--cor);color:var(--cor)}
+#koin button:disabled{opacity:.42;cursor:not-allowed;filter:none;box-shadow:none}
+#koin .k-priv{color:var(--mut);font-size:.8rem;line-height:1.4;margin-top:-4px}
+#koin .k-msg{font-size:.86rem;min-height:1.2em}
+#koin .k-msg.err{color:var(--cor);font-weight:700}
+#koin .k-msg.ok{color:var(--grn);font-weight:700}
+#koin .k-receipt{background:#06122e;border:1px dashed var(--gold);border-radius:16px;padding:14px 16px;font-size:.88rem;display:grid;gap:7px}
+#koin .k-rc-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;padding-bottom:8px;border-bottom:1px dashed var(--line)}
+#koin .k-rc-row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#koin .k-rc-row span{color:var(--mut)}
+#koin .k-rc-badge{background:#f2d58a24;border-color:var(--gold);color:var(--gold);margin:0}
+#koin .k-hist-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+#koin .k-hist{list-style:none;margin:0;padding:0;max-height:320px;overflow:auto;display:grid;gap:8px}
+#koin .k-hist li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 14px;border-radius:14px;background:#06122e88;border:1px solid var(--line);font-size:.88rem}
+#koin .k-hist-meta{display:block;color:var(--mut);font-size:.8rem;margin-top:2px}
+#koin .k-delta{font:700 .92rem Sora,sans-serif;padding:4px 12px;border-radius:999px;white-space:nowrap}
+#koin .k-delta.in{background:#3ddc8422;color:var(--grn);border:1px solid #3ddc8466}
+#koin .k-delta.out{background:#ff7b9322;color:var(--cor);border:1px solid #ff7b9366}
+.hc #koin .k-banner,.hc #koin .k-drop-box,.hc #koin .k-hist li,.hc #koin input,.hc #koin select{background:#000;border-color:#fff;color:#fff}
+.hc #koin .k-banner{border-left-color:#ffe600}
+.hc #koin .k-badge-on,.hc #koin .k-rc-badge,.hc #koin .k-delta.in{background:#000;border-color:#ffe600;color:#ffe600}
+.hc #koin .k-badge-off,.hc #koin .k-delta.out{background:#000;border-color:#fff;color:#fff}
+.hc #koin .k-stats .stat b,.hc #koin .k-msg.err,.hc #koin .k-msg.ok,.hc #koin .k-step.act,.hc #koin .k-step.ok{color:#ffe600}
+.hc #koin .k-step.act span,.hc #koin .k-step.ok span{background:#ffe600;border-color:#ffe600;color:#000}
+.hc #koin .bar{background:#000;border:1px solid #fff}
+.hc #koin .bar i{background:#ffe600}
+.hc #koin .k-receipt{background:#000;border:2px dashed #ffe600}
+.hc #koin button:disabled{background:#000;color:#fff;border:2px dashed #fff;opacity:.65}
+@media(max-width:560px){#koin .k-dep-btns{grid-template-columns:1fr}}
